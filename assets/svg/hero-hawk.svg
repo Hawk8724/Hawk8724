@@ -1,0 +1,150 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 380" width="900" height="380" role="img" aria-label="Shahin - Web Scraping &amp; AI Specialist">
+  <defs>
+    <linearGradient id="bg-grad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#070B12"/>
+      <stop offset="100%" stop-color="#0B1220"/>
+    </linearGradient>
+    <linearGradient id="accent-grad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#00F2FE"/>
+      <stop offset="100%" stop-color="#39D353"/>
+    </linearGradient>
+    <style>
+      .mono { font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace; }
+      .sans { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; }
+      .ascii-row {
+        font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+        font-size: 9.2px;
+        white-space: pre;
+        opacity: 0;
+        animation: fadeInRow 0.35s ease forwards;
+      }
+      .info-row {
+        opacity: 0;
+        animation: fadeInRow 0.45s ease forwards;
+      }
+      .pulse {
+        animation: pulseGlow 2.2s ease-in-out infinite;
+      }
+      .cursor {
+        animation: blink 1s step-end infinite;
+      }
+      @keyframes fadeInRow {
+        from { opacity: 0; }
+        to { opacity: 1; }
+      }
+      @keyframes pulseGlow {
+        0%, 100% { opacity: 1; }
+        50% { opacity: 0.35; }
+      }
+      @keyframes blink {
+        0%, 100% { opacity: 1; }
+        50% { opacity: 0; }
+      }
+    </style>
+  </defs>
+
+  <!-- Terminal Window Frame -->
+  <rect x="1" y="1" width="898" height="378" rx="14" fill="url(#bg-grad)" stroke="#1E293B" stroke-width="1.5"/>
+  <rect x="1" y="1" width="898" height="36" rx="14" fill="#0F172A"/>
+  <rect x="1" y="24" width="898" height="13" fill="#0F172A"/>
+  <line x1="1" y1="37" x2="899" y2="37" stroke="#1E293B" stroke-width="1"/>
+
+  <!-- Window Controls -->
+  <circle cx="24" cy="19" r="5.5" fill="#EF4444"/>
+  <circle cx="44" cy="19" r="5.5" fill="#F59E0B"/>
+  <circle cx="64" cy="19" r="5.5" fill="#39D353"/>
+  <text x="450" y="23" text-anchor="middle" fill="#64748B" font-size="12" class="mono">shahin@hawk8724: ~/whoami</text>
+
+  <!-- Left ASCII Hawk Panel -->
+  <rect x="18" y="50" width="332" height="312" rx="10" fill="#05080F" stroke="#1E293B" stroke-width="1"/>
+  <text x="26" y="64.0" class="ascii-row" style="animation-delay:0.0s"><tspan fill="#05080F">&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;</tspan></text>
+    <text x="26" y="74.2" class="ascii-row" style="animation-delay:0.03s"><tspan fill="#05080F">&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;</tspan><tspan fill="#475569">,;</tspan><tspan fill="#94A3B8">i1t</tspan><tspan fill="#7DD3FC">ttfftt</tspan><tspan fill="#94A3B8">1ii</tspan><tspan fill="#475569">,</tspan><tspan fill="#05080F">&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;</tspan></text>
+    <text x="26" y="84.4" class="ascii-row" style="animation-delay:0.06s"><tspan fill="#05080F">&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;</tspan><tspan fill="#475569">:</tspan><tspan fill="#94A3B8">i1</tspan><tspan fill="#7DD3FC">tttttttfffLLL</tspan><tspan fill="#00F2FE">C</tspan><tspan fill="#7DD3FC">Lf</tspan><tspan fill="#94A3B8">1</tspan><tspan fill="#475569">;</tspan><tspan fill="#05080F">&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;</tspan></text>
+    <text x="26" y="94.6" class="ascii-row" style="animation-delay:0.09s"><tspan fill="#05080F">&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;</tspan><tspan fill="#475569">,</tspan><tspan fill="#94A3B8">i</tspan><tspan fill="#7DD3FC">ffftt</tspan><tspan fill="#94A3B8">t</tspan><tspan fill="#7DD3FC">tttftt</tspan><tspan fill="#94A3B8">tttt</tspan><tspan fill="#7DD3FC">ttLL</tspan><tspan fill="#00F2FE">L</tspan><tspan fill="#7DD3FC">Lf</tspan><tspan fill="#94A3B8">1</tspan><tspan fill="#475569">,</tspan><tspan fill="#05080F">&#160;&#160;&#160;&#160;&#160;&#160;</tspan></text>
+    <text x="26" y="104.8" class="ascii-row" style="animation-delay:0.12s"><tspan fill="#05080F">&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;</tspan><tspan fill="#475569">,</tspan><tspan fill="#39D353">1f</tspan><tspan fill="#7DD3FC">f</tspan><tspan fill="#94A3B8">t1iiiii1</tspan><tspan fill="#7DD3FC">tff</tspan><tspan fill="#94A3B8">t</tspan><tspan fill="#7DD3FC">fft</tspan><tspan fill="#94A3B8">t111t</tspan><tspan fill="#7DD3FC">ffLL</tspan><tspan fill="#00F2FE">L</tspan><tspan fill="#39D353">1</tspan><tspan fill="#05080F">&#160;&#160;&#160;&#160;&#160;</tspan></text>
+    <text x="26" y="115.0" class="ascii-row" style="animation-delay:0.15s"><tspan fill="#05080F">&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;</tspan><tspan fill="#475569">,</tspan><tspan fill="#39D353">11</tspan><tspan fill="#94A3B8">i;</tspan><tspan fill="#475569">:;;:::,,:;</tspan><tspan fill="#39D353">;t</tspan><tspan fill="#94A3B8">i</tspan><tspan fill="#475569">;;::,:;</tspan><tspan fill="#94A3B8">1</tspan><tspan fill="#7DD3FC">LLff</tspan><tspan fill="#00F2FE">G</tspan><tspan fill="#39D353">t</tspan><tspan fill="#05080F">&#160;&#160;&#160;&#160;</tspan></text>
+    <text x="26" y="125.2" class="ascii-row" style="animation-delay:0.18s"><tspan fill="#05080F">&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;</tspan><tspan fill="#39D353">1i</tspan><tspan fill="#94A3B8">;</tspan><tspan fill="#475569">;</tspan><tspan fill="#94A3B8">ii1i11ii1</tspan><tspan fill="#7DD3FC">f</tspan><tspan fill="#39D353">1ft</tspan><tspan fill="#475569">,</tspan><tspan fill="#05080F">&#160;</tspan><tspan fill="#39D353">:</tspan><tspan fill="#475569">:</tspan><tspan fill="#39D353">1f</tspan><tspan fill="#94A3B8">i</tspan><tspan fill="#475569">:</tspan><tspan fill="#94A3B8">i</tspan><tspan fill="#7DD3FC">L</tspan><tspan fill="#00F2FE">CGCC</tspan><tspan fill="#39D353">i</tspan><tspan fill="#05080F">&#160;&#160;&#160;&#160;</tspan></text>
+    <text x="26" y="135.4" class="ascii-row" style="animation-delay:0.21s"><tspan fill="#05080F">&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;</tspan><tspan fill="#39D353">ii</tspan><tspan fill="#94A3B8">i</tspan><tspan fill="#475569">;</tspan><tspan fill="#94A3B8">iiit1111111</tspan><tspan fill="#7DD3FC">t</tspan><tspan fill="#39D353">fft</tspan><tspan fill="#00F2FE">f</tspan><tspan fill="#39D353">t</tspan><tspan fill="#00F2FE">LC</tspan><tspan fill="#39D353">f</tspan><tspan fill="#7DD3FC">t</tspan><tspan fill="#39D353">t</tspan><tspan fill="#94A3B8">t</tspan><tspan fill="#00F2FE">CG088</tspan><tspan fill="#39D353">L</tspan><tspan fill="#05080F">&#160;&#160;&#160;&#160;</tspan></text>
+    <text x="26" y="145.6" class="ascii-row" style="animation-delay:0.24s"><tspan fill="#05080F">&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;</tspan><tspan fill="#39D353">1t</tspan><tspan fill="#94A3B8">i1tt1t</tspan><tspan fill="#7DD3FC">ttt</tspan><tspan fill="#94A3B8">tt1iii;;ii11i</tspan><tspan fill="#7DD3FC">tLL</tspan><tspan fill="#00F2FE">GG</tspan><tspan fill="#39D353">L</tspan><tspan fill="#00F2FE">C888</tspan><tspan fill="#39D353">f</tspan><tspan fill="#05080F">&#160;&#160;&#160;</tspan></text>
+    <text x="26" y="155.8" class="ascii-row" style="animation-delay:0.27s"><tspan fill="#05080F">&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;</tspan><tspan fill="#39D353">t11</tspan><tspan fill="#94A3B8">i</tspan><tspan fill="#7DD3FC">tft</tspan><tspan fill="#94A3B8">11</tspan><tspan fill="#7DD3FC">tftt</tspan><tspan fill="#94A3B8">t1iii</tspan><tspan fill="#475569">;;</tspan><tspan fill="#94A3B8">ii1</tspan><tspan fill="#7DD3FC">f</tspan><tspan fill="#39D353">L</tspan><tspan fill="#00F2FE">G00GG0CLGC</tspan><tspan fill="#39D353">t</tspan><tspan fill="#05080F">&#160;&#160;</tspan></text>
+    <text x="26" y="166.0" class="ascii-row" style="animation-delay:0.3s"><tspan fill="#05080F">&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;</tspan><tspan fill="#39D353">tti</tspan><tspan fill="#475569">:;:</tspan><tspan fill="#94A3B8">i1iii1tt1</tspan><tspan fill="#475569">;;::::,;</tspan><tspan fill="#94A3B8">i1</tspan><tspan fill="#7DD3FC">fL</tspan><tspan fill="#39D353">tL</tspan><tspan fill="#7DD3FC">fff</tspan><tspan fill="#94A3B8">t</tspan><tspan fill="#475569">;</tspan><tspan fill="#94A3B8">i1</tspan><tspan fill="#39D353">t</tspan><tspan fill="#475569">:</tspan><tspan fill="#05080F">&#160;</tspan></text>
+    <text x="26" y="176.2" class="ascii-row" style="animation-delay:0.33s"><tspan fill="#05080F">&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;</tspan><tspan fill="#39D353">iLi</tspan><tspan fill="#475569">;:;</tspan><tspan fill="#94A3B8">i</tspan><tspan fill="#7DD3FC">t</tspan><tspan fill="#94A3B8">1</tspan><tspan fill="#7DD3FC">t</tspan><tspan fill="#94A3B8">1i111</tspan><tspan fill="#475569">;::::::::;</tspan><tspan fill="#94A3B8">1</tspan><tspan fill="#7DD3FC">tf</tspan><tspan fill="#94A3B8">t1</tspan><tspan fill="#39D353">1</tspan><tspan fill="#00F2FE">L</tspan><tspan fill="#39D353">f</tspan><tspan fill="#94A3B8">i</tspan><tspan fill="#475569">::</tspan><tspan fill="#94A3B8">i</tspan><tspan fill="#39D353">;</tspan><tspan fill="#05080F">&#160;&#160;</tspan></text>
+    <text x="26" y="186.4" class="ascii-row" style="animation-delay:0.36s"><tspan fill="#05080F">&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;</tspan><tspan fill="#39D353">;t1</tspan><tspan fill="#475569">;;:;</tspan><tspan fill="#94A3B8">t</tspan><tspan fill="#7DD3FC">ttfLLf</tspan><tspan fill="#94A3B8">i</tspan><tspan fill="#475569">::::,,,,:</tspan><tspan fill="#94A3B8">;1</tspan><tspan fill="#7DD3FC">fttt</tspan><tspan fill="#39D353">f</tspan><tspan fill="#00F2FE">GG</tspan><tspan fill="#39D353">i</tspan><tspan fill="#475569">,</tspan><tspan fill="#05080F">&#160;&#160;</tspan><tspan fill="#475569">;,</tspan><tspan fill="#05080F">&#160;&#160;</tspan></text>
+    <text x="26" y="196.6" class="ascii-row" style="animation-delay:0.39s"><tspan fill="#05080F">&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;</tspan><tspan fill="#475569">,</tspan><tspan fill="#39D353">tLt</tspan><tspan fill="#94A3B8">i</tspan><tspan fill="#475569">;:,::</tspan><tspan fill="#94A3B8">i11</tspan><tspan fill="#7DD3FC">tfLft</tspan><tspan fill="#475569">;,,,,</tspan><tspan fill="#05080F">&#160;</tspan><tspan fill="#475569">:</tspan><tspan fill="#94A3B8">i111i</tspan><tspan fill="#39D353">it</tspan><tspan fill="#00F2FE">Cf</tspan><tspan fill="#475569">:</tspan><tspan fill="#05080F">&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;</tspan></text>
+    <text x="26" y="206.8" class="ascii-row" style="animation-delay:0.42s"><tspan fill="#05080F">&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;</tspan><tspan fill="#39D353">itt1</tspan><tspan fill="#94A3B8">i</tspan><tspan fill="#475569">;::,,::,,:</tspan><tspan fill="#94A3B8">it</tspan><tspan fill="#7DD3FC">LC</tspan><tspan fill="#94A3B8">tii</tspan><tspan fill="#475569">::;</tspan><tspan fill="#94A3B8">1i</tspan><tspan fill="#475569">;::;</tspan><tspan fill="#39D353">i</tspan><tspan fill="#00F2FE">CL</tspan><tspan fill="#475569">,</tspan><tspan fill="#05080F">&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;</tspan></text>
+    <text x="26" y="217.0" class="ascii-row" style="animation-delay:0.45s"><tspan fill="#05080F">&#160;&#160;&#160;&#160;&#160;&#160;</tspan><tspan fill="#475569">,</tspan><tspan fill="#39D353">tf1</tspan><tspan fill="#475569">;;,,,:::;</tspan><tspan fill="#94A3B8">i1t111t</tspan><tspan fill="#7DD3FC">fffftLfLt</tspan><tspan fill="#94A3B8">1i</tspan><tspan fill="#475569">;</tspan><tspan fill="#94A3B8">i</tspan><tspan fill="#00F2FE">LGC</tspan><tspan fill="#39D353">i</tspan><tspan fill="#05080F">&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;</tspan></text>
+    <text x="26" y="227.2" class="ascii-row" style="animation-delay:0.48s"><tspan fill="#05080F">&#160;&#160;&#160;&#160;&#160;</tspan><tspan fill="#39D353">;t1</tspan><tspan fill="#94A3B8">i;</tspan><tspan fill="#475569">;</tspan><tspan fill="#94A3B8">i1ii11111</tspan><tspan fill="#7DD3FC">fftfffLLLffL</tspan><tspan fill="#00F2FE">GG</tspan><tspan fill="#7DD3FC">LLft</tspan><tspan fill="#94A3B8">t</tspan><tspan fill="#00F2FE">C08C</tspan><tspan fill="#05080F">&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;</tspan></text>
+    <text x="26" y="237.4" class="ascii-row" style="animation-delay:0.51s"><tspan fill="#05080F">&#160;&#160;&#160;</tspan><tspan fill="#475569">,</tspan><tspan fill="#39D353">1t</tspan><tspan fill="#7DD3FC">t</tspan><tspan fill="#94A3B8">t</tspan><tspan fill="#7DD3FC">t</tspan><tspan fill="#94A3B8">tt</tspan><tspan fill="#7DD3FC">t</tspan><tspan fill="#94A3B8">t1ttt1</tspan><tspan fill="#7DD3FC">tt</tspan><tspan fill="#94A3B8">1</tspan><tspan fill="#7DD3FC">t</tspan><tspan fill="#94A3B8">ii1i1</tspan><tspan fill="#7DD3FC">t</tspan><tspan fill="#94A3B8">t11t</tspan><tspan fill="#7DD3FC">LfLLfLf</tspan><tspan fill="#39D353">f</tspan><tspan fill="#00F2FE">GGG</tspan><tspan fill="#39D353">i</tspan><tspan fill="#05080F">&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;</tspan></text>
+    <text x="26" y="247.6" class="ascii-row" style="animation-delay:0.54s"><tspan fill="#05080F">&#160;</tspan><tspan fill="#475569">:</tspan><tspan fill="#94A3B8">i</tspan><tspan fill="#7DD3FC">fLfft</tspan><tspan fill="#94A3B8">11i11</tspan><tspan fill="#475569">;;</tspan><tspan fill="#94A3B8">iii1t1ii;</tspan><tspan fill="#475569">;</tspan><tspan fill="#94A3B8">iiiiii111</tspan><tspan fill="#7DD3FC">LLt</tspan><tspan fill="#94A3B8">t</tspan><tspan fill="#7DD3FC">tt</tspan><tspan fill="#39D353">L</tspan><tspan fill="#00F2FE">CG</tspan><tspan fill="#39D353">t</tspan><tspan fill="#05080F">&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;</tspan></text>
+    <text x="26" y="257.8" class="ascii-row" style="animation-delay:0.57s"><tspan fill="#39D353">1L</tspan><tspan fill="#7DD3FC">fLf</tspan><tspan fill="#94A3B8">1i</tspan><tspan fill="#475569">;;</tspan><tspan fill="#94A3B8">1</tspan><tspan fill="#7DD3FC">t</tspan><tspan fill="#94A3B8">tt</tspan><tspan fill="#7DD3FC">t</tspan><tspan fill="#94A3B8">t</tspan><tspan fill="#7DD3FC">tttttff</tspan><tspan fill="#94A3B8">t</tspan><tspan fill="#475569">;;;;;</tspan><tspan fill="#94A3B8">ii</tspan><tspan fill="#475569">;</tspan><tspan fill="#94A3B8">iii</tspan><tspan fill="#7DD3FC">ff</tspan><tspan fill="#94A3B8">1</tspan><tspan fill="#475569">;</tspan><tspan fill="#94A3B8">;i</tspan><tspan fill="#39D353">tf</tspan><tspan fill="#00F2FE">L</tspan><tspan fill="#39D353">f;</tspan><tspan fill="#05080F">&#160;&#160;&#160;&#160;&#160;&#160;&#160;</tspan></text>
+    <text x="26" y="268.0" class="ascii-row" style="animation-delay:0.6s"><tspan fill="#E2E8F0">C</tspan><tspan fill="#7DD3FC">L</tspan><tspan fill="#94A3B8">1ti</tspan><tspan fill="#475569">;:</tspan><tspan fill="#94A3B8">ii11t1111t</tspan><tspan fill="#7DD3FC">tfffLCL</tspan><tspan fill="#94A3B8">i</tspan><tspan fill="#475569">;;;:;;;</tspan><tspan fill="#94A3B8">i;</tspan><tspan fill="#475569">;</tspan><tspan fill="#94A3B8">i11</tspan><tspan fill="#475569">;:</tspan><tspan fill="#39D353">itft</tspan><tspan fill="#7DD3FC">f</tspan><tspan fill="#39D353">t</tspan><tspan fill="#05080F">&#160;&#160;&#160;&#160;&#160;&#160;</tspan></text>
+    <text x="26" y="278.2" class="ascii-row" style="animation-delay:0.63s"><tspan fill="#7DD3FC">f</tspan><tspan fill="#94A3B8">i</tspan><tspan fill="#475569">;;</tspan><tspan fill="#94A3B8">ii1111</tspan><tspan fill="#7DD3FC">t</tspan><tspan fill="#94A3B8">t</tspan><tspan fill="#7DD3FC">ttffttftt</tspan><tspan fill="#94A3B8">1</tspan><tspan fill="#7DD3FC">fC</tspan><tspan fill="#00F2FE">C</tspan><tspan fill="#94A3B8">i</tspan><tspan fill="#475569">;</tspan><tspan fill="#94A3B8">ii</tspan><tspan fill="#475569">;::;</tspan><tspan fill="#94A3B8">iii11i</tspan><tspan fill="#475569">;</tspan><tspan fill="#94A3B8">;</tspan><tspan fill="#39D353">t</tspan><tspan fill="#00F2FE">L</tspan><tspan fill="#39D353">1</tspan><tspan fill="#94A3B8">;</tspan><tspan fill="#39D353">Lt</tspan><tspan fill="#05080F">&#160;&#160;&#160;&#160;&#160;</tspan></text>
+    <text x="26" y="288.4" class="ascii-row" style="animation-delay:0.66s"><tspan fill="#475569">::;</tspan><tspan fill="#94A3B8">i11ii11tttt11ii;iii1</tspan><tspan fill="#7DD3FC">f</tspan><tspan fill="#00F2FE">G</tspan><tspan fill="#7DD3FC">f</tspan><tspan fill="#475569">:::::;</tspan><tspan fill="#94A3B8">;i;i;</tspan><tspan fill="#475569">::;</tspan><tspan fill="#94A3B8">1</tspan><tspan fill="#39D353">tti</tspan><tspan fill="#475569">:</tspan><tspan fill="#94A3B8">i</tspan><tspan fill="#39D353">f</tspan><tspan fill="#475569">,</tspan><tspan fill="#05080F">&#160;&#160;&#160;&#160;</tspan></text>
+    <text x="26" y="298.6" class="ascii-row" style="animation-delay:0.69s"><tspan fill="#475569">:;;</tspan><tspan fill="#94A3B8">i;iiii11111</tspan><tspan fill="#475569">;::;</tspan><tspan fill="#94A3B8">iiii1t</tspan><tspan fill="#7DD3FC">Lf</tspan><tspan fill="#475569">,</tspan><tspan fill="#94A3B8">ii;1i</tspan><tspan fill="#475569">;;;</tspan><tspan fill="#94A3B8">i</tspan><tspan fill="#7DD3FC">t</tspan><tspan fill="#94A3B8">t</tspan><tspan fill="#05080F">&#160;</tspan><tspan fill="#475569">:</tspan><tspan fill="#39D353">i1t</tspan><tspan fill="#475569">:,:</tspan><tspan fill="#39D353">i;</tspan><tspan fill="#05080F">&#160;&#160;&#160;&#160;</tspan></text>
+    <text x="26" y="308.8" class="ascii-row" style="animation-delay:0.72s"><tspan fill="#475569">;::;</tspan><tspan fill="#94A3B8">;</tspan><tspan fill="#475569">:</tspan><tspan fill="#94A3B8">;i1i1i</tspan><tspan fill="#475569">;;;;;;</tspan><tspan fill="#94A3B8">iiiiii</tspan><tspan fill="#7DD3FC">f</tspan><tspan fill="#94A3B8">i</tspan><tspan fill="#05080F">&#160;</tspan><tspan fill="#475569">:</tspan><tspan fill="#94A3B8">i</tspan><tspan fill="#475569">;;::::</tspan><tspan fill="#94A3B8">i1</tspan><tspan fill="#39D353">f</tspan><tspan fill="#94A3B8">1</tspan><tspan fill="#475569">:</tspan><tspan fill="#39D353">ift</tspan><tspan fill="#05080F">&#160;&#160;</tspan><tspan fill="#475569">,;</tspan><tspan fill="#39D353">;</tspan><tspan fill="#05080F">&#160;&#160;&#160;&#160;</tspan></text>
+    <text x="26" y="319.0" class="ascii-row" style="animation-delay:0.75s"><tspan fill="#475569">;:;:</tspan><tspan fill="#94A3B8">iiiiiii</tspan><tspan fill="#475569">;:;;</tspan><tspan fill="#94A3B8">ii</tspan><tspan fill="#475569">;;:;</tspan><tspan fill="#94A3B8">;</tspan><tspan fill="#475569">;</tspan><tspan fill="#94A3B8">i</tspan><tspan fill="#39D353">1</tspan><tspan fill="#05080F">&#160;</tspan><tspan fill="#475569">,,,,</tspan><tspan fill="#05080F">&#160;</tspan><tspan fill="#475569">,:;</tspan><tspan fill="#94A3B8">ii</tspan><tspan fill="#475569">;</tspan><tspan fill="#39D353">11</tspan><tspan fill="#475569">;</tspan><tspan fill="#39D353">11i</tspan><tspan fill="#05080F">&#160;</tspan><tspan fill="#475569">,</tspan><tspan fill="#05080F">&#160;</tspan><tspan fill="#475569">:</tspan><tspan fill="#39D353">:</tspan><tspan fill="#05080F">&#160;&#160;&#160;&#160;</tspan></text>
+    <text x="26" y="329.2" class="ascii-row" style="animation-delay:0.78s"><tspan fill="#475569">;:;</tspan><tspan fill="#94A3B8">i</tspan><tspan fill="#475569">;</tspan><tspan fill="#94A3B8">ii</tspan><tspan fill="#475569">;</tspan><tspan fill="#94A3B8">i1i</tspan><tspan fill="#475569">:::,::,,::::</tspan><tspan fill="#94A3B8">1</tspan><tspan fill="#475569">,</tspan><tspan fill="#05080F">&#160;&#160;&#160;</tspan><tspan fill="#475569">,,:;::;::</tspan><tspan fill="#39D353">11</tspan><tspan fill="#475569">:</tspan><tspan fill="#39D353">it</tspan><tspan fill="#475569">,</tspan><tspan fill="#05080F">&#160;</tspan><tspan fill="#475569">,</tspan><tspan fill="#05080F">&#160;</tspan><tspan fill="#475569">:</tspan><tspan fill="#05080F">&#160;&#160;&#160;&#160;&#160;</tspan></text>
+    <text x="26" y="339.4" class="ascii-row" style="animation-delay:0.81s"><tspan fill="#94A3B8">ii</tspan><tspan fill="#475569">:</tspan><tspan fill="#94A3B8">ii;ii</tspan><tspan fill="#475569">;;;:,,,,,,,,,,</tspan><tspan fill="#94A3B8">;</tspan><tspan fill="#475569">;</tspan><tspan fill="#05080F">&#160;&#160;</tspan><tspan fill="#475569">,,,</tspan><tspan fill="#05080F">&#160;</tspan><tspan fill="#475569">,,</tspan><tspan fill="#05080F">&#160;</tspan><tspan fill="#475569">,,,:</tspan><tspan fill="#94A3B8">i</tspan><tspan fill="#7DD3FC">ft</tspan><tspan fill="#39D353">i1</tspan><tspan fill="#05080F">&#160;</tspan><tspan fill="#475569">,,;</tspan><tspan fill="#39D353">;</tspan><tspan fill="#05080F">&#160;&#160;&#160;&#160;&#160;</tspan></text>
+    <text x="26" y="349.6" class="ascii-row" style="animation-delay:0.84s"><tspan fill="#475569">;</tspan><tspan fill="#94A3B8">i</tspan><tspan fill="#475569">;;;</tspan><tspan fill="#94A3B8">i</tspan><tspan fill="#475569">;;:,::,,:,::::,,</tspan><tspan fill="#94A3B8">i</tspan><tspan fill="#05080F">&#160;&#160;&#160;&#160;</tspan><tspan fill="#475569">,,,</tspan><tspan fill="#05080F">&#160;</tspan><tspan fill="#475569">,,,,,:</tspan><tspan fill="#94A3B8">ii</tspan><tspan fill="#39D353">ft;</tspan><tspan fill="#05080F">&#160;</tspan><tspan fill="#475569">,</tspan><tspan fill="#05080F">&#160;</tspan><tspan fill="#39D353">it</tspan><tspan fill="#05080F">&#160;&#160;&#160;&#160;&#160;</tspan></text>
+
+  <!-- Right Identity & Specs Panel -->
+  <g transform="translate(376, 62)">
+    <!-- Command Prompt -->
+    <text x="0" y="14" fill="#39D353" font-size="13" class="mono">$ <tspan fill="#E2E8F0">neofetch --hawk</tspan><tspan fill="#00F2FE" class="cursor">_</tspan></text>
+
+    <!-- Display Name + Live Status -->
+    <g class="info-row" style="animation-delay:0.15s">
+      <text x="0" y="54" fill="url(#accent-grad)" font-size="30" font-weight="800" class="sans">Shahin</text>
+      <text x="108" y="52" fill="#64748B" font-size="15" class="mono">@Hawk8724</text>
+      <circle cx="482" cy="45" r="5" fill="#39D353" class="pulse"/>
+      <text x="470" y="49" text-anchor="end" fill="#39D353" font-size="11.5" font-weight="600" class="mono">ONLINE</text>
+    </g>
+
+    <!-- Role Title -->
+    <g class="info-row" style="animation-delay:0.25s">
+      <text x="0" y="82" fill="#E2E8F0" font-size="15" font-weight="600" class="sans">Web Scraping &amp; AI Specialist</text>
+      <line x1="0" y1="98" x2="490" y2="98" stroke="#1E293B" stroke-width="1"/>
+    </g>
+
+    <!-- Specs Rows -->
+    <g class="info-row" style="animation-delay:0.35s">
+      <text x="0" y="126" fill="#00F2FE" font-size="12.5" font-weight="700" class="mono">FOCUS</text>
+      <text x="115" y="126" fill="#CBD5E1" font-size="12.5" class="mono">AI Systems • LLM Agents • Automation</text>
+    </g>
+
+    <g class="info-row" style="animation-delay:0.45s">
+      <text x="0" y="154" fill="#00F2FE" font-size="12.5" font-weight="700" class="mono">DOMAINS</text>
+      <text x="115" y="154" fill="#CBD5E1" font-size="12.5" class="mono">Web Scraping • Reverse Engineering • Dashboards</text>
+    </g>
+
+    <g class="info-row" style="animation-delay:0.55s">
+      <text x="0" y="182" fill="#00F2FE" font-size="12.5" font-weight="700" class="mono">STACK</text>
+      <text x="115" y="182" fill="#CBD5E1" font-size="12.5" class="mono">Python • Playwright • FastAPI • Next.js • TypeScript</text>
+    </g>
+
+    <!-- Badges -->
+    <g class="info-row" style="animation-delay:0.65s" transform="translate(0, 212)">
+      <rect x="0" y="0" width="112" height="28" rx="6" fill="#0F172A" stroke="#00F2FE" stroke-opacity="0.45"/>
+      <text x="56" y="18" text-anchor="middle" fill="#00F2FE" font-size="11.5" font-weight="600" class="mono">AI Agents</text>
+
+      <rect x="122" y="0" width="128" height="28" rx="6" fill="#0F172A" stroke="#39D353" stroke-opacity="0.45"/>
+      <text x="186" y="18" text-anchor="middle" fill="#39D353" font-size="11.5" font-weight="600" class="mono">Web Scraping</text>
+
+      <rect x="260" y="0" width="136" height="28" rx="6" fill="#0F172A" stroke="#38BDF8" stroke-opacity="0.45"/>
+      <text x="328" y="18" text-anchor="middle" fill="#38BDF8" font-size="11.5" font-weight="600" class="mono">Reverse Eng.</text>
+
+      <rect x="406" y="0" width="84" height="28" rx="6" fill="#0F172A" stroke="#64748B" stroke-opacity="0.45"/>
+      <text x="448" y="18" text-anchor="middle" fill="#E2E8F0" font-size="11.5" font-weight="600" class="mono">Python</text>
+    </g>
+
+    <!-- Palette Swatches -->
+    <g class="info-row" style="animation-delay:0.75s" transform="translate(0, 266)">
+      <rect x="0" y="0" width="22" height="10" rx="2" fill="#070B12" stroke="#334155"/>
+      <rect x="28" y="0" width="22" height="10" rx="2" fill="#00F2FE"/>
+      <rect x="56" y="0" width="22" height="10" rx="2" fill="#39D353"/>
+      <rect x="84" y="0" width="22" height="10" rx="2" fill="#38BDF8"/>
+      <rect x="112" y="0" width="22" height="10" rx="2" fill="#E2E8F0"/>
+      <text x="490" y="9" text-anchor="end" fill="#475569" font-size="11" class="mono">terminal.cyber.v1</text>
+    </g>
+  </g>
+</svg>
